@@ -1,4 +1,4 @@
-## Welcome to the Joomla News Lister wiki!
+### Welcome to the Joomla News Lister wiki!
 This Joomla plugin provides extended new listening functionality.
 Threw a simple string the plugin will be triggered.
 A JSON string will then give some more information to the plugin.
